@@ -1,0 +1,240 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>С Днем Рождения, Папа!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="sparkles" aria-hidden="true"></div>
+  <header class="hero" id="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <nav class="nav">
+      <div class="logo">Papa Day</div>
+      <button class="sound" id="soundToggle" aria-pressed="false">Off</button>
+    </nav>
+    <div class="hero__content">
+      <p class="eyebrow">Праздник силы, доброты и юмора</p>
+      <h1>С Днем Рождения, Папа</h1>
+      <p class="sub">Сайт-поздравление со светом и моментами, которые оживают.</p>
+      <div class="cta">
+        <button class="btn" id="startBtn">Запустить Сюрприз</button>
+        <button class="btn btn--ghost" id="scrollBtn">Листать Вниз</button>
+      </div>
+    </div>
+    <div class="hero__orb orb--one" aria-hidden="true"></div>
+    <div class="hero__orb orb--two" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <section class="section intro" id="intro">
+      <div class="parallax" data-speed="0.35"></div>
+      <div class="container">
+        <div class="intro__wrap">
+          <div class="intro__badge">Наша хроника</div>
+          <h2>Четыре кадра — четыре истории</h2>
+          <p class="lead">
+            Каждая фотография — остановка времени. Мы добавили свет, движение и новые сюжеты,
+            чтобы этот день наполнился теплом.
+          </p>
+        </div>
+        <div class="pill-grid">
+          <article class="pill">
+            <div class="pill__icon">⚡</div>
+            <div>
+              <h3>Энергия</h3>
+              <p>Ты заряжаешь всех вокруг уверенностью и драйвом.</p>
+            </div>
+          </article>
+          <article class="pill">
+            <div class="pill__icon">🌊</div>
+            <div>
+              <h3>Спокойствие</h3>
+              <p>Даже шторм становится тише, когда ты рядом.</p>
+            </div>
+          </article>
+          <article class="pill">
+            <div class="pill__icon">🎯</div>
+            <div>
+              <h3>Смелость</h3>
+              <p>Ты идёшь вперёд - на новые старты.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="slider-controls">
+          <button class="slider__btn slider__btn--prev" id="slidePrev" aria-label="Предыдущая карточка">‹</button>
+          <button class="slider__btn slider__btn--next" id="slideNext" aria-label="Следующая карточка">›</button>
+        </div>
+        <div class="grid" id="galleryTrack">
+          <article class="card" data-index="1">
+            <div class="card__media">
+              <img src="image/1.jpg" alt="Фото папы 1" />
+              <video src="video/1.mp4" muted playsinline preload="metadata"></video>
+            </div>
+            <div class="card__body">
+              <h3>Теплая поездка к морю</h3>
+              <p>Солнце, солёный ветер и смех.</p>
+              <button class="card__btn">Показать видео</button>
+            </div>
+          </article>
+         <article class="card" id="card-2" data-index="2">
+            <div class="card__media">
+              <img src="image/2.jpg" alt="Фото папы 2" />
+              <video src="video/2.mp4" muted playsinline preload="metadata"></video>
+            </div>
+            <div class="card__body">
+              <h3>Первое сентября</h3>
+              <p>Бант, букет и звонок.</p>
+              <button class="card__btn">Показать видео</button>
+            </div>
+          </article>
+          <article class="card" data-index="3">
+            <div class="card__media">
+              <img src="image/3.jpg" alt="Фото папы 3" />
+              <video src="video/3.mp4" muted playsinline preload="metadata"></video>
+            </div>
+            <div class="card__body">
+              <h3>Первое сентября — другой ракурс</h3>
+              <p>Взгляд со стороны.</p>
+              <button class="card__btn">Показать видео</button>
+            </div>
+          </article>
+          <article class="card" data-index="4">
+            <div class="card__media">
+              <img src="image/4.jpg" alt="Фото папы 4" />
+              <video src="video/4.mp4" muted playsinline preload="metadata"></video>
+            </div>
+            <div class="card__body">
+              <h3>Суперспортсмен</h3>
+              <p>Сила, характер и движение вперёд — настоящий драйв.</p>
+              <button class="card__btn">Показать видео</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section feature-video" id="featureVideo">
+      <div class="parallax" data-speed="0.28"></div>
+      <div class="container">
+        <div class="video-frame video-frame--solo">
+          <video
+            class="feature-video__player"
+            controls
+            loop
+            autoplay
+            muted
+            playsinline
+            preload="metadata"
+
+          >
+            <source src="video/dr.mp4" type="video/mp4" />
+            Ваш браузер не поддерживает видео. Скачайте файл по ссылке:
+            <a href="video/dr.mp4">video/dr.mp4</a>
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stats" id="stats">
+      <div class="parallax" data-speed="0.22"></div>
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Мгновения в цифрах</p>
+          <h2>Твои суперсилы</h2>
+        </div>
+        <div class="stats__grid">
+          <article class="stat">
+            <p class="stat__label">Смеха в минуту</p>
+            <p class="stat__value" data-target="120">0</p>
+            <span class="stat__hint">проверено нами</span>
+          </article>
+          <article class="stat">
+            <p class="stat__label">Улыбок в день</p>
+            <p class="stat__value" data-target="15">0</p>
+            <span class="stat__hint">минимум, а лучше больше</span>
+          </article>
+          <article class="stat">
+            <p class="stat__label">Новых идей</p>
+            <p class="stat__value" data-target="8">0</p>
+            <span class="stat__hint">каждую неделю</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section timeline" id="timeline">
+      <div class="parallax" data-speed="0.18"></div>
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Теплая линия</p>
+          <h2>Маршрут дня</h2>
+        </div>
+        <div class="timeline__list">
+          <article class="timeline__item">
+            <div class="timeline__bullet"></div>
+            <div>
+              <h3>С утра</h3>
+              <p>Первый кофе и любимая песня — чтобы день сразу улыбнулся.</p>
+            </div>
+          </article>
+          <article class="timeline__item">
+            <div class="timeline__bullet"></div>
+            <div>
+              <h3>Днём</h3>
+              <p>Прогулка, наполненная светом и радостью.</p>
+            </div>
+          </article>
+          <article class="timeline__item">
+            <div class="timeline__bullet"></div>
+            <div>
+              <h3>Вечером</h3>
+              <p>Дом, уют и кино — под звуки нашего смеха.</p>
+            </div>
+          </article>
+          <article class="timeline__item">
+            <div class="timeline__bullet"></div>
+            <div>
+              <h3>Всегда</h3>
+              <p> Спасибо за силу и свет.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section message" id="message">
+      <div class="parallax" data-speed="0.2"></div>
+      <div class="container">
+        <h2>С днем рождения, папа!</h2>
+        <p class="lead"> Пусть каждый новый год будет наполнен теплом, радостью и яркими моментами!</p>
+        <div class="stamp">Best Dad Ever</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>Сделано с любовью</span>
+      <button class="btn btn--tiny" id="backTop">Наверх</button>
+    </div>
+  </footer>
+
+  <audio id="bgAudio" src="video/The Raveonettes — D.R.U.G.S. (www.lightaudio.ru).mp3" preload="auto" loop></audio>
+  <div class="backdrop" id="backdrop" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
